@@ -1,0 +1,15 @@
+*.exe
+*.bin
+*.safetensors
+*.pth
+*.pt
+.venv/
+build/
+release/
+models/
+cache/
+logs/
+__pycache__/
+.env
+settings.json
+history.json
