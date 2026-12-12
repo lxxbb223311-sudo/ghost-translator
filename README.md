@@ -2,7 +2,7 @@
 
 Windows 本地屏幕翻译工具。框选外文区域，再选一个字幕显示区域，让译文出现在你想看的位置。
 
-**[下载完整模型测试版 →]([https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0](https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0-preview.1))** · [安装说明](INSTALL.md) · [模型选择](MODELS.md) · [验收范围](VALIDATION.md)
+**[下载完整模型测试版 →](https://github.com/lxbb223311-sudo/ghost-translator/releases/tag/v1.0.0-preview.1)** · [安装说明](INSTALL.md) · [模型选择](MODELS.md) · [验收范围](VALIDATION.md)
 
 > 当前版本为 **1.0.0 预发布测试版**。完整 Qwen2.5-7B 已包含在安装包中；其他电脑、低显存显卡和 CPU 模式仍需要实际测试。
 
