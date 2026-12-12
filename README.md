@@ -2,7 +2,7 @@
 
 Windows 本地屏幕翻译工具。框选外文区域，再选一个字幕显示区域，让译文出现在你想看的位置。
 
-**[下载完整模型测试版 →](https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0)** · [安装说明](INSTALL.md) · [模型选择](MODELS.md) · [验收范围](VALIDATION.md)
+**[下载完整模型测试版 →]([https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0](https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0-preview.1))** · [安装说明](INSTALL.md) · [模型选择](MODELS.md) · [验收范围](VALIDATION.md)
 
 > 当前版本为 **1.0.0 预发布测试版**。完整 Qwen2.5-7B 已包含在安装包中；其他电脑、低显存显卡和 CPU 模式仍需要实际测试。
 
@@ -21,7 +21,7 @@ Windows 本地屏幕翻译工具。框选外文区域，再选一个字幕显示
 
 ## 下载与安装
 
-到 **[Releases 下载页面](https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0)**，展开 **Assets**，下载：
+到 **[Releases 下载页面]([https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0](https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0-preview.1))**，展开 **Assets**，下载：
 
 1. `幽灵翻译_完整模型安装版_1.0.0.exe`
 2. `幽灵翻译_完整模型安装版_1.0.0-1.bin` 至 `-9.bin`，共 **9 个分包，不能漏下**。
