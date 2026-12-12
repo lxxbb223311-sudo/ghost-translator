@@ -21,7 +21,7 @@ Windows 本地屏幕翻译工具。框选外文区域，再选一个字幕显示
 
 ## 下载与安装
 
-到 **[Releases 下载页面]([https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0](https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0-preview.1))**，展开 **Assets**，下载：
+到 **[Releases 下载页面](https://github.com/lxxbb223311-sudo/ghost-translator/releases/tag/v1.0.0-preview.1)**，展开 **Assets**，下载：
 
 1. `幽灵翻译_完整模型安装版_1.0.0.exe`
 2. `幽灵翻译_完整模型安装版_1.0.0-1.bin` 至 `-9.bin`，共 **9 个分包，不能漏下**。
